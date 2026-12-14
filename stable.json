@@ -1,7 +1,7 @@
 {
-  "version": "0.6.4",
-  "downloadUrl": "https://github.com/mrnuked/nuke-net-updates/releases/download/v0.6.4/NukeNet-Setup-0.6.4.exe",
-  "releaseNotesUrl": "https://github.com/mrnuked/nuke-net-updates/releases/tag/v0.6.4",
-  "sha256": "84b4b9c1f35c75580989f69f6cfcf0b492dba4cecc70400e964c821f3e55d5f8",
-  "publishedAt": "2026-11-14T16:32:13Z"
+  "version": "0.6.5",
+  "downloadUrl": "https://github.com/mrnuked/nuke-net-updates/releases/download/v0.6.5/NukeNet-Setup-0.6.5.exe",
+  "releaseNotesUrl": "https://github.com/mrnuked/nuke-net-updates/releases/tag/v0.6.5",
+  "sha256": "455a24a0e1699fbed59548699bb4b9af239c5458d245857ae96ead6b30b45376",
+  "publishedAt": "2026-12-14T14:21:41Z"
 }
